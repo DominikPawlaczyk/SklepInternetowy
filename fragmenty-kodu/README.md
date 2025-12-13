@@ -2,7 +2,7 @@
 
 Ten folder zawiera **fragmenty kodu** ilustrujące implementację poszczególnych funkcjonalności projektu.
 
-## 📁 Struktura Plików
+## Struktura Plików
 
 ### Funkcjonalności Użytkownika
 - **F1-F2-Autentykacja.js** - Rejestracja i logowanie użytkownika
@@ -18,7 +18,7 @@ Ten folder zawiera **fragmenty kodu** ilustrujące implementację poszczególnyc
 ### Wzorce Projektowe
 - **Wzorce-Projektowe.js** - Implementacja wzorców: Singleton, Layered Architecture, Middleware, Repository, Factory
 
-## 🎯 Mapowanie Funkcjonalności
+## Mapowanie Funkcjonalności
 
 | ID | Funkcjonalność | Plik | Priorytet |
 |----|----------------|------|-----------|
@@ -37,7 +37,7 @@ Ten folder zawiera **fragmenty kodu** ilustrujące implementację poszczególnyc
 | F13 | Zarządzanie produktami (admin) | F13-F14-Admin.js | Wysoki |
 | F14 | Zarządzanie zamówieniami (admin) | F13-F14-Admin.js | Wysoki |
 
-## 🏗️ Architektura Warstwowa
+## Architektura Warstwowa
 
 Każdy fragment kodu ilustruje 4 warstwy:
 
@@ -46,7 +46,7 @@ Każdy fragment kodu ilustruje 4 warstwy:
 3. **Controller (Presentation Layer)** - Obsługa requestów HTTP
 4. **Routes (API Layer)** - Definicja endpointów REST API
 
-## 🎨 Wzorce Projektowe
+## Wzorce Projektowe
 
 ### Singleton
 - Implementacja w `AuthService`, `ProductService`, `OrderService`
@@ -60,13 +60,13 @@ Każdy fragment kodu ilustruje 4 warstwy:
 - `authenticateToken` - weryfikacja JWT
 - `isAdmin` - sprawdzanie uprawnień administratora
 
-## 📝 Uwagi
+## Uwagi
 
 - Fragmenty kodu są **uproszczone** i pokazują tylko kluczowe elementy
 - Pełna implementacja znajduje się w folderach `backend/` i `frontend/`
 - Kod jest zgodny z diagramami UML i wymaganiami funkcjonalnymi
 
-## 🔗 REST API Endpoints
+## REST API Endpoints
 
 ### Autentykacja
 - `POST /api/auth/register` - F1
